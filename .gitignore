@@ -278,3 +278,7 @@ uv.lock
 .tokensave
 
 .codebase-memory/
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
